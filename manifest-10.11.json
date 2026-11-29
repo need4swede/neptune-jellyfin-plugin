@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/need4swede/neptune-plugins/main/assets/mdm.jpg",
     "versions": [
       {
+        "version": "1.3.5.0",
+        "changelog": "Release 1.3.5.0.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/mdm_1.3.5_jf-10.11.zip",
+        "checksum": "b0838235a62420c4a0f47f6d5d11e661",
+        "timestamp": "2026-11-29T01:03:12Z"
+      },
+      {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
         "targetAbi": "10.11.0.0",
@@ -275,6 +283,14 @@
     "category": "need4swede",
     "imageUrl": "https://raw.githubusercontent.com/need4swede/neptune-plugins/main/assets/indexers.jpg",
     "versions": [
+      {
+        "version": "1.3.5.0",
+        "changelog": "Release 1.3.5.0.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/indexers_1.3.5_jf-10.11.zip",
+        "checksum": "a525d731b3b3be360b2beb84dde32763",
+        "timestamp": "2026-11-29T01:03:12Z"
+      },
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
@@ -543,6 +559,14 @@
     "imageUrl": "https://raw.githubusercontent.com/need4swede/neptune-plugins/main/assets/transcoder.jpg",
     "versions": [
       {
+        "version": "1.3.5.0",
+        "changelog": "Release 1.3.5.0.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/transcoder_1.3.5_jf-10.11.zip",
+        "checksum": "2c4042e2286532d6e5b463e4392c4ffc",
+        "timestamp": "2026-11-29T01:03:12Z"
+      },
+      {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
         "targetAbi": "10.11.0.0",
@@ -633,6 +657,14 @@
     "category": "need4swede",
     "imageUrl": "https://raw.githubusercontent.com/need4swede/neptune-plugins/main/assets/studio.jpg",
     "versions": [
+      {
+        "version": "1.3.5.0",
+        "changelog": "Release 1.3.5.0.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/need4swede/neptune-plugins/releases/download/v1.3.5/studio_1.3.5_jf-10.11.zip",
+        "checksum": "b0b39eb00053c7a492f490d8fee66095",
+        "timestamp": "2026-11-29T01:03:12Z"
+      },
       {
         "version": "1.3.4.0",
         "changelog": "Release 1.3.4.0.",
